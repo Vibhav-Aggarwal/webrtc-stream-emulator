@@ -1,0 +1,34 @@
+{
+  "name": "webrtc-stream-emulator",
+  "version": "1.0.0",
+  "description": "Zero-extension, driverless synthetic media stream emulator and dynamic track injector for WebRTC sessions via Chrome DevTools Protocol (CDP).",
+  "main": "bin/cli.js",
+  "bin": {
+    "webrtc-stream-emulator": "bin/cli.js",
+    "wse": "bin/cli.js"
+  },
+  "keywords": [
+    "webrtc",
+    "cdp",
+    "chrome-devtools-protocol",
+    "virtual-camera",
+    "mediastream",
+    "replace-track",
+    "synthetic-video",
+    "qa-automation",
+    "testing"
+  ],
+  "author": "Vibhav Aggarwal <vibhav.aggarwal2@gmail.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Vibhav-Aggarwal/webrtc-stream-emulator.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Vibhav-Aggarwal/webrtc-stream-emulator/issues"
+  },
+  "homepage": "https://github.com/Vibhav-Aggarwal/webrtc-stream-emulator#readme",
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
